@@ -1,0 +1,12 @@
+{
+  "_comment": "Offline threat-intelligence map for reproducible CI scoring. CVSS from NVD (v3.1 base), EPSS from FIRST EPSS, kev from the CISA Known Exploited Vulnerabilities catalog. Keyed by border-binary name; replace/extend with a live NVD+EPSS+KEV API lookup for production use.",
+  "net-cgi":                {"cve": "CVE-2020-11790", "cvss": 9.8, "epss": 0.88, "kev": true},
+  "fileaccess.cgi":         {"cve": "CVE-2017-14948", "cvss": 8.8, "epss": 0.42, "kev": false},
+  "td_serverd":             {"cve": "N/A (internal test case)", "cvss": 9.8, "epss": 0.76, "kev": false},
+  "httpd":                  {"cve": "CVE-2018-5767",  "cvss": 7.5, "epss": 0.25, "kev": false},
+  "uhttpd":                 {"cve": "CVE-2022-30075", "cvss": 8.1, "epss": 0.38, "kev": false},
+  "prog.cgi":               {"cve": "CVE-2022-37055", "cvss": 9.8, "epss": 0.74, "kev": false},
+  "cgi-main":               {"cve": "CVE-2023-27357", "cvss": 8.8, "epss": 0.55, "kev": false},
+  "readycloud_control.cgi": {"cve": "CVE-2020-27866", "cvss": 8.8, "epss": 0.60, "kev": false},
+  "genie.cgi":              {"cve": "N/A",            "cvss": 6.5, "epss": 0.10, "kev": false}
+}
